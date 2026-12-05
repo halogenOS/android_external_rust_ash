@@ -1,0 +1,30 @@
+{
+  "features": [
+    "debug",
+    "linked",
+    "std"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_ash_license": "external_rust_crates_ash-0.38_license",
+    "libash": "libash_0_38"
+  },
+  "package": {
+    "ash": {
+      "license_text": [
+        "LICENSE-APACHE"
+      ],
+      "host_supported": false,
+      "add_module_block": "ash_module_block.bp.fragment"
+    }
+  },
+  "workspace_excludes": [
+    "analysis",
+    "ash-examples",
+    "ash-rewrite",
+    "ash-window",
+    "generator",
+    "generator-rewrite"
+  ]
+}
